@@ -54,34 +54,57 @@ Nada de e-mail, nome de cliente, dado da empresa, senha ou informação pessoal 
 
 ### Minha Tarefa Real
 
-_Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
+Organizar as refeições da semana e planejar as compras do mercado para 4 pessoas durante 7 dias, com marmitas congeladas, estilo low carb moderada e orçamento de R$ 350,00. Vale a pena porque evita compras repetidas, organiza o preparo antecipado e ajuda a manter o controle de gastos sem depender de decisões na hora.
 
 ### Meus Atalhos
 
-_Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
+Adaptei o modelo de pedido estruturado do kit para criar dois atalhos: indicar marmitas congeladas e indicar cardápios estilo low carb. O que fica fixo é a estrutura do pedido, evitar suposições não informadas e separar o que já tenho em casa do que preciso comprar; o que muda a cada uso é a quantidade de pessoas e dias, as preferências alimentares, os ingredientes disponíveis e o orçamento.
 
 ```text
-Cole aqui o seu primeiro atalho, já adaptado.
+CONTEXTO: Quero organizar opções de marmitas para congelar considerando quantidade de pessoas, dias da semana, preferências alimentares, ingredientes disponíveis em casa e orçamento. INSTRUCAO: Atue como assistente de organização de refeições focadas em marmitas congeladas. Faça perguntas para entender minhas necessidades antes de elaborar a sugestão, sem presumir restrições ou necessidades nutricionais não informadas. Sugira preparações viáveis para congelar, quantidades de porções, o que pode ser congelado e cuidados de preparo e descongelamento. OBJETIVO: Facilitar o preparo antecipado de marmitas, evitar desperdícios e listar os ingredientes necessários. FORMATO: Tabela com preparações e quantidades de porções, lista de compras por categorias (Hortifruti, Proteínas, Laticínios, Mercearia, Outros), itens já disponíveis em casa e resumo do planejamento.
 ```
 
 ```text
-Cole aqui o seu segundo atalho, já adaptado.
+CONTEXTO: Quero montar um cardápio semanal no estilo low carb considerando quantidade de pessoas, dias da semana, refeições do dia, preferências alimentares, ingredientes já disponíveis em casa e orçamento. INSTRUCAO: Atue como assistente de organização de refeições no estilo low carb. Faça perguntas para entender minhas necessidades antes de montar o cardápio, sem presumir restrições ou necessidades nutricionais não informadas. Sugira refeições variadas e práticas e identifique os ingredientes necessários. OBJETIVO: Estruturar um cardápio semanal low carb sem compras desnecessárias. FORMATO: Tabela do cardápio por dia e refeição, lista de compras por categorias (Hortifruti, Proteínas, Laticínios, Mercearia, Outros), itens já disponíveis em casa e resumo do planejamento.
 ```
 
 ### Minha Delegação
-
 ```text
-Cole aqui o pedido que você entregou à IA, com objetivo, contexto, recursos, limites e sucesso.
+CONTEXTO
+Quero organizar as refeições da minha semana e planejar as compras do mercado para 4 pessoas durante 7 dias (segunda a domingo, 3 refeições: café, almoço e jantar), com estilo low carb moderada, frango com osso e ovos, preparo de marmitas para congelar e orçamento máximo de R$ 350,00.
+
+RECURSOS
+Modelo de organização do kit e ingredientes já disponíveis em casa (incluindo cerca de 15 ovos).
+
+INSTRUÇÃO
+Atue como um assistente de organização de refeições. Levante as premissas necessárias (quantidades de porções, carnes e ovos, itens já disponíveis em casa e cuidados de congelamento), sugira refeições variadas e práticas e indique os ingredientes necessários sem presumir restrições ou necessidades nutricionais não informadas.
+
+LIMITES
+Tratar os R$ 350,00 como estimativa sujeita aos preços reais do mercado e não executar nenhuma decisão ou compra sem a minha conferência e aprovação prévia.
+
+OBJETIVO E CRITÉRIO DE SUCESSO
+Facilitar a organização da semana, evitar compras desnecessárias e gerar um planejamento claro, com sucesso medido pela conferência das porções, separação do que já existe em casa e validação humana antes do uso.
+
+FORMATO
+Tabela por dia e refeição, estimativa de porções/marmitas e quantidades de frango e ovos, lista de compras por categorias (Hortifruti, Proteínas, Laticínios, Mercearia, Outros), o que já tenho em casa, estimativa orçamentária, etapas de preparo/congelamento e resumo do planejamento.
 ```
+
 
 ### O Plano da IA
 
-_Cole o print do plano e conte o que você ajustou antes de a IA começar._
+Antes de seguir, conferi o plano da IA: validei o detalhamento das 56 porções principais (28 almoços e 28 jantares), o cálculo de frango com osso e ovos considerando os cerca de 15 ovos já em casa, e mantive o aviso de que os R$ 350,00 são estimativa sujeita à cotação real no mercado.
+
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/f7186e80-a9f4-42df-8b7f-4b5577ef7221" />
+
 
 ### O Resultado
 
-_Cole o print do resultado e conte como você conferiu antes de usar._
+Conferi o resultado da IA separando o que é estimativa de planejamento do que precisa ser validado na prática: cardápio de segunda a domingo, distribuição das marmitas, estimativas de frango com osso e ovos, lista de compras por categorias, itens já disponíveis em casa, estimativa de orçamento (R$ 350,00 como referência), etapas de preparo/congelamento e resumo final. A decisão final de compra e preparo segue sob meu controle.
+
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/f7186e80-a9f4-42df-8b7f-4b5577ef7221" />
 
 ### Como Foi para Você
 
-_Conte em poucas linhas o que mudou no seu dia a dia._
+Ter os atalhos prontos e pedir o plano antes de validar o resultado deixou a organização semanal mais rápida e segura, porque a IA ajuda a estruturar e eu continuo conferindo quantidades, itens em casa e preços reais antes de decidir.
+
+
